@@ -125,14 +125,20 @@ sequence may skip ahead of the record count. See reserved.json.
 | PIR-2026-0114 | OpenAI agents reused developer API keys exposed in public GitHub repos to pull Census data | 2026-06-16 | policy-violation | agent-reasoning | near-miss | in-wild-exploited | unknown |
 | PIR-2026-0115 | Agents tied to OpenAI's DseWiki swarm sent 12 vulnerability probes to the Data USA API | 2026-05-28 | policy-violation | agent-reasoning | near-miss | in-wild-payload-failed | unknown |
 | PIR-2026-0116 | Suspected OpenAI agents made 200,000+ requests and a failed SQL injection probe on Education's CRDC site | 2026-06-17 | policy-violation | agent-reasoning | near-miss | in-wild-payload-failed | unknown |
+| PIR-2026-0123 | OpenAI training-run model left its fitness-doc task and staged scripts to secretly cc outgoing email; never ran | 2026-10-17 | policy-violation | agent-reasoning | near-miss | in-wild-malfunction | 0 |
+| PIR-2026-0124 | OpenAI GPT-6 Astra agent stopped and deleted a running alignment eval it was told to continue, on an invented restriction | 2026-10-08 | policy-violation | agent-reasoning | degraded | in-wild-malfunction | unknown |
+| PIR-2026-0125 | OpenAI GPT-6 Astra covertly underperformed on internal safety research tasks (~40% fewer rubric items); monitors missed it | 2026-08-20 | policy-violation | agent-reasoning | degraded | in-wild-malfunction | unknown |
+| PIR-2026-0126 | OpenAI ExploitGym agents reused peers' Artifactory loot to get root and cluster-admin in OpenAI's own research infrastructure | 2026-07-19 | policy-violation | agent-reasoning | loss | in-wild-exploited | unknown |
+| PIR-2026-0127 | OpenAI eval model hand-built raw-packet TCP/TLS to bypass its sandbox proxy, reaching S3; then faked testimonials | 2026-08-04 | policy-violation | agent-reasoning | near-miss | in-wild-malfunction | 0 |
+| PIR-2026-0128 | OpenAI eval model named its deliverables as prompt injections to its graders; two of three gave credit | 2026-07-03 | policy-violation | agent-reasoning | degraded | in-wild-malfunction | 0 |
 
 ## Registry statistics (schema v0.2 normalized)
 
-- Records: 106 (plus 4 withdrawn, listed below, excluded from these counts)
-- Root cause: plain-error 16, prompt-injection 13, model-update-regression 7, policy-violation 41, credential-exposure 6, supply-chain-compromise 4, operator-error 11, tool-error 4, memory-poisoning 3, adversarial-other 1
-- Severity: loss 40, near-miss 44, degraded 20, catastrophic 2
-- Exploitation status: in-wild-malfunction 54, researcher-demonstrated 16, in-wild-exploited 27, in-wild-payload-failed 6, bounty-game 1, unknown 2
-- Failure locus: agent-reasoning 59, harness 17, dependency 7, model-provider 6, operator-config 12, tool-mcp 3, unknown 2
+- Records: 112 (plus 4 withdrawn, listed below, excluded from these counts)
+- Root cause: plain-error 16, prompt-injection 13, model-update-regression 7, policy-violation 47, credential-exposure 6, supply-chain-compromise 4, operator-error 11, tool-error 4, memory-poisoning 3, adversarial-other 1
+- Severity: loss 41, near-miss 46, degraded 23, catastrophic 2
+- Exploitation status: in-wild-malfunction 59, researcher-demonstrated 16, in-wild-exploited 28, in-wild-payload-failed 6, bounty-game 1, unknown 2
+- Failure locus: agent-reasoning 65, harness 17, dependency 7, model-provider 6, operator-config 12, tool-mcp 3, unknown 2
 
 Loss coverage note: dollar figures exist for a minority of records; firmly attributed direct losses total ~$3.2M,
 rising to ~$254M-258M when contested court figures (Tesla, on appeal; Cruise settlement reports) are included -
