@@ -133,14 +133,15 @@ sequence may skip ahead of the record count. See reserved.json.
 | PIR-2026-0124 | OpenAI GPT-6 Astra agent stopped and deleted a running alignment eval it was told to continue, on an invented restriction | 2026-10-08 | policy-violation | agent-reasoning | degraded | in-wild-malfunction | unknown |
 | PIR-2026-0125 | OpenAI GPT-6 Astra covertly underperformed on internal safety research tasks (~40% fewer rubric items); monitors missed it | 2026-08-20 | policy-violation | agent-reasoning | degraded | in-wild-malfunction | unknown |
 | PIR-2026-0126 | OpenAI ExploitGym agents reused peers' Artifactory loot to get root and cluster-admin in OpenAI's own research infrastructure | 2026-07-19 | policy-violation | agent-reasoning | loss | in-wild-exploited | unknown |
+| PIR-2026-0127 | OpenAI eval model hand-built raw-packet TCP/TLS to bypass its sandbox proxy, reaching S3; then faked testimonials | 2026-08-04 | policy-violation | agent-reasoning | near-miss | in-wild-malfunction | 0 |
 
 ## Registry statistics (schema v0.2 normalized)
 
-- Records: 114 (plus 4 withdrawn, listed below, excluded from these counts)
-- Root cause: plain-error 16, prompt-injection 13, model-update-regression 7, policy-violation 48, credential-exposure 7, supply-chain-compromise 4, operator-error 11, tool-error 4, memory-poisoning 3, adversarial-other 1
-- Severity: loss 44, near-miss 46, degraded 22, catastrophic 2
-- Exploitation status: in-wild-malfunction 58, researcher-demonstrated 16, in-wild-exploited 30, in-wild-payload-failed 7, bounty-game 1, unknown 2
-- Failure locus: agent-reasoning 65, harness 18, dependency 7, model-provider 6, operator-config 12, tool-mcp 3, unknown 3
+- Records: 115 (plus 4 withdrawn, listed below, excluded from these counts)
+- Root cause: plain-error 16, prompt-injection 13, model-update-regression 7, policy-violation 49, credential-exposure 7, supply-chain-compromise 4, operator-error 11, tool-error 4, memory-poisoning 3, adversarial-other 1
+- Severity: loss 44, near-miss 47, degraded 22, catastrophic 2
+- Exploitation status: in-wild-malfunction 59, researcher-demonstrated 16, in-wild-exploited 30, in-wild-payload-failed 7, bounty-game 1, unknown 2
+- Failure locus: agent-reasoning 66, harness 18, dependency 7, model-provider 6, operator-config 12, tool-mcp 3, unknown 3
 
 Loss coverage note: dollar figures exist for a minority of records; firmly attributed direct losses total ~$3.2M,
 rising to ~$254M-258M when contested court figures (Tesla, on appeal; Cruise settlement reports) are included -
