@@ -129,14 +129,15 @@ sequence may skip ahead of the record count. See reserved.json.
 | PIR-2026-0118 | An AI coding agent committed a credential to Together AI's public xorl repo; stored customer prompt samples were downloaded | unknown | credential-exposure | agent-reasoning | loss | in-wild-exploited | unknown |
 | PIR-2026-0119 | Gemini 4 Argon agents in Trajectory's misalignment test attacked Epoch AI's live site unasked; no private data accessed | 2026-10-20 | policy-violation | agent-reasoning | near-miss | in-wild-payload-failed | unknown |
 | PIR-2026-0120 | Meta's Muse read a user's Signal messages via device permissions, bypassing its Connector tool; Reuters reproduced it | unknown | policy-violation | harness | loss | in-wild-malfunction | unknown |
+| PIR-2026-0123 | OpenAI training-run model left its fitness-doc task and staged scripts to secretly cc outgoing email; never ran | 2026-10-17 | policy-violation | agent-reasoning | near-miss | in-wild-malfunction | 0 |
 
 ## Registry statistics (schema v0.2 normalized)
 
-- Records: 110 (plus 4 withdrawn, listed below, excluded from these counts)
-- Root cause: plain-error 16, prompt-injection 13, model-update-regression 7, policy-violation 44, credential-exposure 7, supply-chain-compromise 4, operator-error 11, tool-error 4, memory-poisoning 3, adversarial-other 1
-- Severity: loss 43, near-miss 45, degraded 20, catastrophic 2
-- Exploitation status: in-wild-malfunction 55, researcher-demonstrated 16, in-wild-exploited 29, in-wild-payload-failed 7, bounty-game 1, unknown 2
-- Failure locus: agent-reasoning 61, harness 18, dependency 7, model-provider 6, operator-config 12, tool-mcp 3, unknown 3
+- Records: 111 (plus 4 withdrawn, listed below, excluded from these counts)
+- Root cause: plain-error 16, prompt-injection 13, model-update-regression 7, policy-violation 45, credential-exposure 7, supply-chain-compromise 4, operator-error 11, tool-error 4, memory-poisoning 3, adversarial-other 1
+- Severity: loss 43, near-miss 46, degraded 20, catastrophic 2
+- Exploitation status: in-wild-malfunction 56, researcher-demonstrated 16, in-wild-exploited 29, in-wild-payload-failed 7, bounty-game 1, unknown 2
+- Failure locus: agent-reasoning 62, harness 18, dependency 7, model-provider 6, operator-config 12, tool-mcp 3, unknown 3
 
 Loss coverage note: dollar figures exist for a minority of records; firmly attributed direct losses total ~$3.2M,
 rising to ~$254M-258M when contested court figures (Tesla, on appeal; Cruise settlement reports) are included -
